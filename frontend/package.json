@@ -2,15 +2,15 @@
   "name": "@remnawave/subscription-page",
   "version": "8.0.1",
   "private": false,
-  "homepage": "https://github.com/remnawave",
+  "homepage": "https://github.com/shashachkaaa/Wardwave-subscription-page",
   "bugs": {
-    "url": "https://github.com/remnawave/subscription-page/issues"
+    "url": "https://github.com/shashachkaaa/Wardwave-subscription-page/issues"
   },
   "license": "AGPL-3.0-only",
   "author": "REMNAWAVE <github.com/remnawave>",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/remnawave/subscription-page.git"
+    "url": "git+https://github.com/shashachkaaa/Wardwave-subscription-page.git"
   },
   "type": "module",
   "scripts": {
