@@ -1,6 +1,6 @@
-## Remnawave Subscription Page
+## Wardwave Subscription Page
 
-Learn more about Remnawave [here](https://docs.rw/).
+Based on [Remnawave](https://docs.rw/). Wardwave project: [documentation repository](https://github.com/shashachkaaa/Wardwave).
 
 # Contributors
 
