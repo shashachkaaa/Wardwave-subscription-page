@@ -7,9 +7,9 @@
             "fr"
         ],
         "branding": {
-            "name": "Subscription",
-            "logoUrl": "https://docs.rw/img/logo.svg",
-            "supportUrl": "https://t.me/remnawave"
+            "name": "Wardwave Subscription",
+            "logoUrl": "https://raw.githubusercontent.com/shashachkaaa/Wardwave/main/static/img/logo.svg",
+            "supportUrl": "https://github.com/shashachkaaa/Wardwave/issues"
         }
     },
     "platforms": {
