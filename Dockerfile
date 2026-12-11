@@ -15,13 +15,13 @@ RUN npm run build \
 FROM node:24.22-trixie-slim
 WORKDIR /opt/app
 
-LABEL org.opencontainers.image.title="Remnawave Subscription Page"
-LABEL org.opencontainers.image.description="Remnawave Subscription Page"
-LABEL org.opencontainers.image.url="https://github.com/remnawave/subscription-page"
-LABEL org.opencontainers.image.source="https://github.com/remnawave/subscription-page"
-LABEL org.opencontainers.image.vendor="Remnawave"
+LABEL org.opencontainers.image.title="Wardwave Subscription Page"
+LABEL org.opencontainers.image.description="Wardwave Subscription Page"
+LABEL org.opencontainers.image.url="https://github.com/shashachkaaa/Wardwave-subscription-page"
+LABEL org.opencontainers.image.source="https://github.com/shashachkaaa/Wardwave-subscription-page"
+LABEL org.opencontainers.image.vendor="Wardwave"
 LABEL org.opencontainers.image.licenses="AGPL-3.0"
-LABEL org.opencontainers.image.documentation="https://docs.rw"
+LABEL org.opencontainers.image.documentation="https://github.com/shashachkaaa/Wardwave"
 
 
 RUN apt-get update && apt-get install -y --no-install-recommends curl && rm -rf /var/lib/apt/lists/*
