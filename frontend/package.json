@@ -1,7 +1,7 @@
 {
-  "name": "@remnawave/subscription-page",
+  "name": "@wardwave/subscription-page-frontend",
   "version": "8.0.1",
-  "private": false,
+  "private": true,
   "homepage": "https://github.com/shashachkaaa/Wardwave-subscription-page",
   "bugs": {
     "url": "https://github.com/shashachkaaa/Wardwave-subscription-page/issues"
